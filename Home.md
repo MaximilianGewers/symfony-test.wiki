@@ -3,6 +3,7 @@ Welcome to the symfony-test wiki!
 
 Unit and Functional Test:
 
+<pre>
 <?php
 use Symfony\Bundle\FrameworkBundle\Test\WebTestCase;
 use Symfony\Component\HttpFoundation\Response;
@@ -137,3 +138,4 @@ class test extends WebTestCase
 
 
 }
+</pre>
