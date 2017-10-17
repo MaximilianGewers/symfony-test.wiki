@@ -3,7 +3,7 @@ Welcome to the symfony-test wiki!
 
 Unit and Functional Test:
 
---Not Showing all code... edit to view
+## Not Showing all code... edit to view
 <pre>
 <?php
 use Symfony\Bundle\FrameworkBundle\Test\WebTestCase;
